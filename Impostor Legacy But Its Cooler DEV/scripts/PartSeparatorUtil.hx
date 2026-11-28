@@ -31,7 +31,7 @@ function psArray(value:Dynamic):Array<Dynamic>
 	if (value == null) return [];
 	try
 	{
-		if (value.length != null) return cast value;
+		if (value.length != null) return cast(value, Array);
 	}
 	catch (e:Dynamic) {}
 	return [];
